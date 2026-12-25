@@ -11,6 +11,16 @@
 <!-- cards:start 自動更新。ここから cards:end までは org-stats が書き換えます -->
 
 <p>
+<a href="https://github.com/Poteto-Groove/easy-cities">
+<picture>
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Poteto-Groove/.github/main/profile/assets/card-easy-cities-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Poteto-Groove/.github/main/profile/assets/card-easy-cities-wide-dark.svg">
+  <img src="https://raw.githubusercontent.com/Poteto-Groove/.github/main/profile/assets/card-easy-cities-wide.svg" width="100%" alt="easy-cities">
+</picture>
+</a>
+</p>
+
+<p>
 <a href="https://github.com/Poteto-Groove/SchemDepot">
 <picture>
   <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Poteto-Groove/.github/main/profile/assets/card-schemdepot-narrow.svg">
