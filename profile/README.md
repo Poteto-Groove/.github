@@ -2,7 +2,7 @@
 <picture>
   <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Poteto-Groove/.github/main/profile/assets/header-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Poteto-Groove/.github/main/profile/assets/header-wide-dark.svg">
-  <img src="https://raw.githubusercontent.com/Poteto-Groove/.github/main/profile/assets/header-wide.svg" width="100%" alt="Poteto-Groove: Minecraft plugins &amp; tools">
+  <img src="https://raw.githubusercontent.com/Poteto-Groove/.github/main/profile/assets/header-wide.svg" width="100%" alt="Poteto-Groove: Plugins, tools &amp; games">
 </picture>
 </p>
 
